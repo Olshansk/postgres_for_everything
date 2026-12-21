@@ -66,6 +66,7 @@ as an example, put up a PR with a link! Make sure to use the new [pull request t
 - [Language Servers](#language-servers)
 - [Data Privacy \& Security (or Data Masking)](#data-privacy--security-or-data-masking)
 - [Financial Ledgers](#financial-ledgers)
+- [Infrastructure State](#infrastructure-state)
 - [Miscellaneous](#miscellaneous)
 
 ## Blog Posts & Articles
@@ -304,6 +305,10 @@ as an example, put up a PR with a link! Make sure to use the new [pull request t
 ## Financial Ledgers
 
 - [pgledger](https://github.com/pgr0ss/pgledger): A double entry ledger implementation in PostgreSQL
+
+## Infrastructure State
+
+- [ops0-ai/oxid](https://github.com/ops0-ai/oxid): Infrastructure as code engine that uses Postgres as the state backend, with a row and a lock per resource and SQL queries over state.
 
 ## Miscellaneous
 
